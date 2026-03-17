@@ -1,0 +1,5 @@
+next: OK
+framer-motion: OK
+lucide-react: OK
+react: OK
+react-dom: OK

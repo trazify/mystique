@@ -1,0 +1,34 @@
+﻿node.exe : Γ¿» Failed to 
+start server
+At line:1 char:1
++ & "C:\nvm4w\nodejs/node.
+exe" "C:\nvm4w\nodejs/node
+_modules/npm/bin/np ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (Γ  
+  ¿» Failed to start se   
+ rver:String) [], Remo    
+teException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+Error: listen EADDRINUSE: 
+address already in use 
+:::3000
+    at <unknown> (Error: 
+listen EADDRINUSE: 
+address already in use 
+:::3000)
+    at new Promise 
+(<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 3000
+}
+[?25h
